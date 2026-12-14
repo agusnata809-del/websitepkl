@@ -375,7 +375,7 @@ nav {
 .mission-item {
     padding: 25px;
     background-color: #111827;
-    border: 1px solid rgba(0, 245, 255, 0.2);
+    /*border: 1px solid rgba(0, 245, 255, 0.2);*/
     border-radius: 10px;
     text-align: left;
     transition: 0.3s;
@@ -383,14 +383,14 @@ nav {
 
 .vision-item h3,
 .mission-item h3 {
-    color: #00f5ff;
+    /*color: #00f5ff;*/
     font-size: 20px;
     margin-bottom: 15px;
 }
 
 .vision-item p,
 .mission-item p {
-    color: #aab4c8;
+    /*color: #aab4c8;*/
     font-size: 14px;
     line-height: 1.8;
 }
@@ -452,23 +452,46 @@ nav {
     .projects-list {
         grid-template-columns: 1fr;
     }
+    
 
     .about-container {
-    grid-template-columns: 1fr;
-    gap: 30px;
+        max-width: 1000px;
+        margin: auto;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 70px;
     }
 
     .about-image {
-        max-width: 280px;
-        margin: auto;
+        width: 280px;
+        flex-shrink: 0;
     }
 
     .about-image img {
-        height: 340px;
+        display: block;
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 15px;
     }
 
     .about-content {
-        text-align: center;
+    flex: 1;
+    text-align: left;
+    }
+
+    .about-content h2 {
+        font-size: 36px;
+        margin-bottom: 20px;
+    }
+
+    .about-content p {
+        max-width: 550px;
+        font-size: 16px;
+        line-height: 1.9;
+        color: #aab4c8;
     }
 
 
@@ -672,43 +695,44 @@ nav {
     }
 }
 
-.about {
-    padding: 60px 20px;
-}
+@media screen and (max-width: 768px) {
+    .about {
+        padding: 60px 20px;
+    }
 
-.about-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 25px;
-    width: 100%;
-}
+    .about-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
 
-.about-image {
-    width: 100%;
-    max-width: 220px;
-    margin: auto;
-}
+    .about-image {
+        width: 100%;
+        max-width: 220px;
+        margin: auto;
+    }
 
-.about-image img {
-    display: block;
-    width: 100%;
-    height: 260px;
-    object-fit: cover;
-    object-position: center;
-}
+    .about-image img {
+        display: block;
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        object-position: center;
+    }
 
-.about-content {
-    width: 100%;
-    max-width: 100%;
-    text-align: center;
-}
+    .about-content {
+        width: 100%;
+        max-width: 600px;
+        text-align: center;
+    }
 
-.about-content p:last-child {
-    max-width: 100%;
-    margin: 0;
-    line-height: 1.8;
-    overflow-wrap: break-word;
+    .about-content p:last-child {
+        max-width: 500px;
+        margin: 0 auto;
+        line-height: 1.8;
+        overflow-wrap: break-word;
+    }
 }
 
 .activities {
