@@ -165,17 +165,6 @@ nav {
     transition: 0.3s;
 }
 
-.skill-item h3 {
-    color: #ffffff;
-    font-size: 20px;
-}
-
-.skill-item:hover {
-    border-color: #00f5ff;
-    box-shadow: 0 0 20px rgba(0, 245, 255, 0.2);
-    transform: translateY(-8px);
-}
-
 .projects {
     padding: 100px 8%;
     background-color: #0d1220;
@@ -198,9 +187,9 @@ nav {
 
 .projects-list {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
     gap: 25px;
-    max-width: 1050px;
+    max-width: 500px;
     width: 100%;
     margin: 0 auto;
 }
@@ -319,6 +308,61 @@ nav {
     margin: 0 auto;
     line-height: 1.8;
 }
+
+.learning {
+    padding: 100px 8%;
+    background-color: #080b14;
+}
+
+.learning-content {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.learning h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #fff;
+}
+
+.learning h2 span {
+    color: #00f5ff;
+}
+
+.learning-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.learning-item {
+    padding: 30px 25px;
+    background-color: #111827;
+    border: 1px solid rgba(0, 245, 255, 0.2);
+    border-radius: 10px;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.learning-item h3 {
+    color: #00f5ff;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.learning-item p {
+    color: #aab4c8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.learning-item:hover {
+    border-color: #ff00e6;
+    box-shadow: 0 0 20px rgba(255, 0, 230, 0.2);
+    transform: translateY(-8px);
+}
+
 
 @media screen and (max-width: 768px) {
 
